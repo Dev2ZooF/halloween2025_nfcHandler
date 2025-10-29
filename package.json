@@ -1,0 +1,28 @@
+{
+  "name": "nfc-ntag215-reader",
+  "version": "1.0.0",
+  "description": "Lecteur NFC pour cartes NTAG215 avec uTrust 3700 F",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test:mqtt": "node test-mqtt.js",
+    "test:singleton": "node exemple-singleton.js"
+  },
+  "keywords": [
+    "nfc",
+    "ntag215",
+    "pcsc",
+    "utrust",
+    "reader"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mqtt": "^5.14.1",
+    "pcsclite": "^1.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
